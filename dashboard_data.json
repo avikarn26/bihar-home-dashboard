@@ -1,19 +1,19 @@
 {
   "meta": {
-    "version": "v84",
+    "version": "v86",
     "projectName": "Gaon ka Ghar",
     "phase": "DPC Done · Brick Work Started · B-Unit",
     "startDate": "07-May-2026",
-    "lastUpdated": "17-Nov-2026",
-    "day": 195,
-    "validationStatus": "PASSED — vendors, categories & monthly all reconcile to ₹3,681,323"
+    "lastUpdated": "11-Dec-2026",
+    "day": 219,
+    "validationStatus": "PASSED — vendors, categories & monthly all reconcile to ₹3,710,303"
   },
   "summary": {
-    "totalPaid": 3710573,
-    "totalBilled": 3681323,
-    "paymentsCount": 116,
-    "entriesCount": 230,
-    "vendorsCount": 16,
+    "totalPaid": 3739553,
+    "totalBilled": 3710303,
+    "paymentsCount": 120,
+    "entriesCount": 235,
+    "vendorsCount": 17,
     "vendorAdvance": 30000,
     "balanceDue": 750
   },
@@ -31,22 +31,22 @@
     {
       "name": "Avinash",
       "sub": "Self GPay + Bank",
-      "amount": 2813195,
-      "pct": 75.8,
+      "amount": 2813975,
+      "pct": 75.2,
       "color": "#5B9DFF"
     },
     {
       "name": "Papa",
       "sub": "GPay",
-      "amount": 728378,
-      "pct": 19.6,
+      "amount": 756578,
+      "pct": 20.2,
       "color": "#F2A93B"
     },
     {
       "name": "Chota Bhai",
       "sub": "GPay",
       "amount": 169000,
-      "pct": 4.6,
+      "pct": 4.5,
       "color": "#A78BFA"
     }
   ],
@@ -77,7 +77,11 @@
     },
     {
       "month": "Nov-2026",
-      "billed": 13000
+      "billed": 28000
+    },
+    {
+      "month": "Dec-2026",
+      "billed": 13980
     }
   ],
   "vendors": [
@@ -1341,14 +1345,29 @@
     {
       "name": "Electrician",
       "type": "",
-      "billed": 20000,
-      "paid": 20000,
+      "billed": 42980,
+      "paid": 42980,
       "status": "paid",
       "tx": [
         [
           "14-Oct",
           "Electrician payment",
           20000
+        ],
+        [
+          "09-Nov",
+          "Electrician payment — B unit",
+          15000
+        ],
+        [
+          "06-Dec",
+          "Electrician payment — B unit",
+          7200
+        ],
+        [
+          "11-Dec",
+          "Electrician payment — B unit",
+          780
         ]
       ]
     },
@@ -1382,6 +1401,35 @@
           "17-Nov",
           "Advance — grill work (no bill yet)",
           30000
+        ],
+        [
+          "17-Nov",
+          "Advance — grill work (no bill yet)",
+          30000
+        ],
+        [
+          "17-Nov",
+          "Advance — grill work (no bill yet)",
+          30000
+        ]
+      ]
+    },
+    {
+      "name": "Carpenter",
+      "type": "Carpentry",
+      "billed": 6000,
+      "paid": 6000,
+      "status": "paid",
+      "tx": [
+        [
+          "11-Dec",
+          "Carpenter payment — B unit share (wood ratio)",
+          2324
+        ],
+        [
+          "11-Dec",
+          "Carpenter payment — C unit share (wood ratio)",
+          3676
         ]
       ]
     }
@@ -2603,6 +2651,42 @@
       "a": 30000,
       "ds": "Advance — grill work (no bill yet)",
       "md": "Cash"
+    },
+    {
+      "d": "09-Nov",
+      "m": "Nov-2026",
+      "by": "Papa",
+      "to": "Electrician",
+      "a": 15000,
+      "ds": "Electrician payment — B unit",
+      "md": "Cash"
+    },
+    {
+      "d": "06-Dec",
+      "m": "Dec-2026",
+      "by": "Papa",
+      "to": "Electrician",
+      "a": 7200,
+      "ds": "Electrician payment — B unit",
+      "md": "Cash"
+    },
+    {
+      "d": "11-Dec",
+      "m": "Dec-2026",
+      "by": "Papa",
+      "to": "Carpenter",
+      "a": 6000,
+      "ds": "Carpenter payment",
+      "md": "Cash"
+    },
+    {
+      "d": "11-Dec",
+      "m": "Dec-2026",
+      "by": "Avinash",
+      "to": "Electrician",
+      "a": 780,
+      "ds": "Electrician payment — B unit",
+      "md": "Cash"
     }
   ],
   "unpaid": [
@@ -2793,7 +2877,7 @@
     {
       "name": "Labour",
       "color": "#EC4899",
-      "amount": 127460,
+      "amount": 133460,
       "subs": [
         [
           "Daily Labour-Mitti Bharai",
@@ -2812,6 +2896,10 @@
         [
           "Site Labour",
           9460
+        ],
+        [
+          "Carpentry",
+          6000
         ],
         [
           "Gitti Movement",
@@ -2890,15 +2978,15 @@
     {
       "name": "Electrical",
       "color": "#8884d8",
-      "amount": 47865,
+      "amount": 70845,
       "subs": [
+        [
+          "Electrician Labour",
+          42980
+        ],
         [
           "Electrical Items",
           27865
-        ],
-        [
-          "Electrician Labour",
-          20000
         ]
       ]
     }
@@ -2955,8 +3043,8 @@
   ],
   "unitFunding": {
     "split": {
-      "bUnit": 1832842,
-      "cUnit": 1848482
+      "bUnit": 1858146,
+      "cUnit": 1852158
     },
     "funders": [
       {
@@ -2964,9 +3052,9 @@
         "unit": "C",
         "commitment": 1500000,
         "threshold": 1000000,
-        "unitSpend": 1848482,
-        "utilized": 848482,
-        "remaining": 651518,
+        "unitSpend": 1852158,
+        "utilized": 852158,
+        "remaining": 647842,
         "notes": "Avinash funds first ₹10L of C-Unit spend; Deepu funds the next ₹15L of C-Unit spend beyond that"
       }
     ]
